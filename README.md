@@ -1,5 +1,6 @@
 # la_adult_film
-![GitHub · Change is constant  GitHub keeps you ahead  · GitHub · GitHub](https://github.com/user-attachments/assets/fc6ac800-f392-4c90-8cfd-18efd6c9acfd)
+<img width="850" height="850" alt="image" src="https://github.com/user-attachments/assets/cb355da6-8cec-4504-8be7-94ea8b1b1156" />
+
 
 <img width="638" height="384" alt="Screenshot 2026-12-01 12 12 34 PM" src="https://github.com/user-attachments/assets/09a7ad72-df55-46c5-a088-4cd6a3de0fd8" />
 
