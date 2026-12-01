@@ -2,4 +2,15 @@ $var1/TITLE[1]
 $---
 transform-expr-050
 
-  
+  In transform-expr-043 expression
+
+$var1 instance of xs:untyped, $var1/TITLE[1] instance of xs:untyped
+LOOK
+
+$var2 instance of element(*, xs:untyped), $var1/TITLE[1] instance of element(*, xs:untyped)
+
+Comment }
+
+
+
+
